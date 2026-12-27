@@ -134,12 +134,6 @@ Voir `water_management_data/catalog.md`, `dataset_catalog.csv` et la documentati
 - [Arnesano](https://doi.org/10.17632/c837v6p8ph.2), CC BY 4.0.
 - [Doukkala](https://zenodo.org/records/13811232), CC BY 4.0.
 
-## Expérience V2 — paramètres et résultats vérifiés
-
-Le script du coéquipier propose le mode DL : 200 scénarios par défaut (40 normaux et 160 avec fuite), environ 80 jonctions ciblées, 40 capteurs virtuels (24 pression/16 débit), 7 jours sur grille de 15 min, 673 instants par scénario accepté. Maximum théorique si les 200 réussissent : 5 384 000 observations propres et autant de valeurs bruitées (même observation, deux variantes). Les données réelles générées dépendent du solveur et des contrôles. Les fuites de jonction sont abruptes ou progressives, 8–42 mm de diamètre équivalent, 3–24 h (minimum 4 h pour la progression), horaires variables. Les demandes sont stochastiques et hypothétiques. Les paramètres PDA par défaut sont 0 m minimum, 20 m requis, exposant 0,5. Le diamètre de fuite ne correspond pas à une rupture réelle de conduite. La rugosité simulée présente une perturbation commune ±8 % ; bruit gaussien de pression 0,08 mH2O et écart-type de débit max(1,5 % du débit absolu, 0,05 L/s). Ces valeurs ne sont pas calibrées sur le terrain.
-
-La séparation 70/15/15 cible les jonctions de fuite. Les effectifs réellement acceptés et la disjonction doivent être vérifiés. Les labels `y_*`, identifiants et diagnostics restent séparés des features, et les prétraitements ML devront être ajustés sur train uniquement. Aucun modèle ML n'est entraîné ici.
-
 ## Lancement
 
 Depuis PowerShell, avec Python 3 installé (idéalement l'environnement qui a exécuté V1) :
