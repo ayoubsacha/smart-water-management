@@ -1,5 +1,84 @@
 # Projet irrigation — V2 indépendante
 
+## Accès au projet : guide de téléchargement et de consultation
+
+**Pour le professeur et les membres de l'équipe :** les scripts, ce README et le notebook Jupyter sont dans le dépôt GitHub. Les fichiers de données complets sont distribués séparément dans la release, pour éviter les limites Git/Git LFS. Aucun recalcul hydraulique n'est nécessaire pour consulter les données et les analyses existantes.
+
+### 1. Télécharger le dépôt
+
+Ouvrir [smart-water-management](https://github.com/ayoubsacha/smart-water-management), puis **Code → Download ZIP** et décompresser le dépôt dans un dossier neuf. Il est également possible de le cloner :
+
+```bash
+git clone https://github.com/ayoubsacha/smart-water-management.git
+cd smart-water-management
+```
+
+### 2. Télécharger les données de la release
+
+Ouvrir la [release publique data-complete](https://github.com/ayoubsacha/smart-water-management/releases/tag/data-complete). Télécharger **les cinq archives ZIP** ci-dessous, ainsi que le [manifeste des fichiers et SHA-256](https://github.com/ayoubsacha/smart-water-management/releases/download/data-complete/complete_dataset_manifest.json) :
+
+- [smart-water-all-data-v2-part-01.zip](https://github.com/ayoubsacha/smart-water-management/releases/download/data-complete/smart-water-all-data-v2-part-01.zip)
+- [smart-water-all-data-v2-part-02.zip](https://github.com/ayoubsacha/smart-water-management/releases/download/data-complete/smart-water-all-data-v2-part-02.zip)
+- [smart-water-all-data-v2-part-03.zip](https://github.com/ayoubsacha/smart-water-management/releases/download/data-complete/smart-water-all-data-v2-part-03.zip)
+- [smart-water-all-data-v2-part-04.zip](https://github.com/ayoubsacha/smart-water-management/releases/download/data-complete/smart-water-all-data-v2-part-04.zip)
+- [smart-water-all-data-v2-part-05.zip](https://github.com/ayoubsacha/smart-water-management/releases/download/data-complete/smart-water-all-data-v2-part-05.zip)
+
+Les cinq ZIP sont des archives autonomes (environ 242 Mio au total). Même la petite cinquième archive doit être extraite. Ne pas confondre ces fichiers avec le ZIP automatique « Source code » de GitHub, qui ne contient pas l'intégralité des données.
+
+### 3. Extraire les archives au bon emplacement
+
+Extraire **chacune des cinq archives dans la racine du dépôt décompressé/cloné**, là où se trouvent `README.md` et `Analyse_donnees_irrigation_V2.ipynb`. Ne pas créer un sous-dossier supplémentaire pour chaque ZIP. Si GitHub contient déjà quelques fichiers de données, travailler dans une copie neuve du dépôt : les archives fournissent la copie complète des dossiers de données. Conserver une sauvegarde de toute modification personnelle.
+
+Structure attendue après extraction :
+
+```text
+smart-water-management/
+├── README.md
+├── Analyse_donnees_irrigation_V2.ipynb
+├── balerma_simulation/
+├── water_management_data/
+│   ├── network_models/Balerma.inp
+│   ├── irrigation_demand/
+│   ├── sensor_data/
+│   ├── additional_datasets/
+│   ├── catalog.md
+│   └── dataset_catalog.csv
+└── simulation_outputs/
+    ├── sensor_readings.csv
+    ├── sensor_readings_noisy.csv
+    ├── balerma_dl_dataset.npz
+    ├── leak_ground_truth.csv
+    ├── verification_v2.json
+    └── REPORT_V2.md
+```
+
+### 4. Ouvrir et consulter le notebook Jupyter
+
+**Emplacement du notebook :** [Analyse_donnees_irrigation_V2.ipynb](./Analyse_donnees_irrigation_V2.ipynb), directement à la racine du dépôt, à côté du README. Le notebook décrit les sources, les fichiers, les variables, la qualité des données et l'EDA (Balerma, Arnesano, Doukkala et signaux acoustiques).
+
+Pour l'ouvrir localement, depuis la racine du projet, avec Python 3 :
+
+```bash
+python -m pip install numpy pandas matplotlib jupyter nbconvert
+jupyter notebook Analyse_donnees_irrigation_V2.ipynb
+```
+
+`rasterio` peut être installé en complément pour les analyses géospatiales du raster Doukkala. Les dépendances pour reconstruire la simulation sont décrites dans `balerma_simulation/requirements_v2.txt`.
+
+Consulter les résultats enregistrés dans le notebook ; utiliser **Run All** uniquement si l'on souhaite recalculer l'EDA après avoir extrait toutes les données. Il n'est pas nécessaire de relancer EPANET ni le constructeur V2 pour consulter le projet livré. Les instructions historiques de reconstruction ci-dessous ne sont utiles que pour reproduire la simulation.
+
+### 5. Documentation et distinction des sources
+
+- **Catalogue des sources :** `water_management_data/catalog.md` et `water_management_data/dataset_catalog.csv`.
+- **Rapport de simulation :** `simulation_outputs/REPORT_V2.md` et `simulation_outputs/verification_v2.json`.
+- **Balerma :** modèle hydraulique public ; mesures de pression/débit et fuites générées par EPANET **SIMULÉES**.
+- **Arnesano et Doukkala :** données agricoles indépendantes (observations et estimations selon les fichiers), pas des observations de Balerma.
+- **Acoustique :** 1 000 WAV issus du jeu expérimental correspondant à [Zenodo 18631450](https://doi.org/10.5281/zenodo.18631450), dont bruits avec/sans fuite et bruits ambiants ; pas de mesures acoustiques de Balerma.
+
+Aucun détecteur de fuites entraîné et validé sur un réseau réel, ni système de streaming opérationnel, n'est revendiqué à ce stade. Les documentations, attributions et licences d'origine sont conservées dans les données à extraire.
+
+---
+
 ## Objectif
 
 Jumeau numérique d'un réseau agricole pressurisé, suivi des pressions/débits et préparation d'une future détection/localisation de fuites. Nos recherches n'ont pas identifié de données de terrain publiques vérifiées réunissant le même réseau, sa topologie, ses mesures hydrauliques temporelles et ses incidents réels. Le modèle Balerma et EPANET 2.2 permettent de construire des expériences **SIMULÉES**. Arnesano et Doukkala sont des sources agricoles distinctes et ne sont jamais des mesures de Balerma.
