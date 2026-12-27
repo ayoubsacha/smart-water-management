@@ -1,0 +1,233 @@
+Running original steady state
+Original PASS [20.00138505194257, 68.46099548926409] [-542.4096983958487, 260.76173179256847]
+Starting DL run: 200 scenarios | demand_model=PDA | roughness_jitter=0.08
+S0000 [train] PASS | P 8.06..102.55 m | normal
+S0001 [train] PASS | P 21.01..108.16 m | normal
+S0002 [train] PASS | P 8.19..104.87 m | normal
+S0003 [train] PASS | P 15.64..104.14 m | normal
+S0004 [train] PASS | P 15.03..108.80 m | normal
+S0005 [train] PASS | P 9.64..107.50 m | normal
+S0006 [train] PASS | P 9.01..106.58 m | normal
+S0007 [train] PASS | P 15.64..107.78 m | normal
+S0008 [train] PASS | P 8.45..104.41 m | normal
+S0009 [train] PASS | P 11.67..105.96 m | normal
+S0010 [train] PASS | P 11.83..107.89 m | normal
+S0011 [train] PASS | P 20.75..107.38 m | normal
+S0012 [train] PASS | P 8.55..107.81 m | normal
+S0013 [train] PASS | P 19.08..105.93 m | normal
+S0014 [train] PASS | P 8.07..105.98 m | normal
+S0015 [train] PASS | P 12.39..107.55 m | normal
+S0016 [train] PASS | P 8.34..99.13 m | normal
+S0017 [train] PASS | P 8.74..104.25 m | normal
+S0018 [train] PASS | P 10.76..108.16 m | normal
+S0019 [train] PASS | P 8.60..103.11 m | normal
+S0020 [train] PASS | P 8.05..105.86 m | normal
+S0021 [train] PASS | P 12.91..107.24 m | normal
+S0022 [train] PASS | P 17.19..106.22 m | normal
+S0023 [train] PASS | P 9.73..106.66 m | normal
+S0024 [train] PASS | P 13.10..105.82 m | normal
+S0025 [train] PASS | P 8.06..106.00 m | normal
+S0026 [train] PASS | P 9.17..106.16 m | normal
+S0027 [train] PASS | P 15.58..106.51 m | normal
+S0028 [val] PASS | P 8.65..105.08 m | normal
+S0029 [val] PASS | P 8.39..107.71 m | normal
+S0030 [val] PASS | P 8.45..105.99 m | normal
+S0031 [val] PASS | P 9.99..106.20 m | normal
+S0032 [val] PASS | P 20.82..107.99 m | normal
+S0033 [val] PASS | P 9.64..107.39 m | normal
+S0034 [test] PASS | P 16.50..108.52 m | normal
+S0035 [test] PASS | P 9.33..106.33 m | normal
+S0036 [test] PASS | P 8.10..105.77 m | normal
+S0037 [test] PASS | P 13.53..108.65 m | normal
+S0038 [test] PASS | P 8.10..102.86 m | normal
+S0039 [test] PASS | P 17.56..109.73 m | normal
+S0040 [train] PASS | P 9.19..107.70 m | incipient_ramp @ 125001 (6.18..21.42 L/s)
+S0041 [train] PASS | P 8.26..101.46 m | abrupt @ 58 (20.40..25.36 L/s)
+S0042 [train] PASS | P 8.61..110.21 m | abrupt @ 228 (20.45..24.69 L/s)
+S0043 [train] PASS | P 11.95..106.86 m | abrupt @ 41 (2.38..3.40 L/s)
+S0044 [train] PASS | P 19.07..108.66 m | abrupt @ 87 (25.69..29.75 L/s)
+S0045 [train] PASS | P 8.62..104.62 m | incipient_ramp @ 282 (1.14..5.02 L/s)
+S0046 [train] PASS | P 15.64..105.19 m | incipient_ramp @ 107 (2.36..8.90 L/s)
+S0047 [train] PASS | P 8.75..106.86 m | abrupt @ 144 (6.54..7.81 L/s)
+S0048 [train] PASS | P 21.35..110.23 m | abrupt @ 95 (5.03..6.44 L/s)
+S0049 [train] PASS | P 9.26..107.80 m | abrupt @ 40 (6.48..9.27 L/s)
+S0050 [train] PASS | P 8.32..105.87 m | abrupt @ 28001 (17.61..19.88 L/s)
+S0051 [train] PASS | P 8.04..101.97 m | abrupt @ 322 (5.34..6.04 L/s)
+S0052 [train] PASS | P 14.52..107.22 m | abrupt @ 134 (15.59..20.27 L/s)
+S0053 [train] PASS | P 8.94..105.90 m | abrupt @ 50 (1.83..2.97 L/s)
+S0054 [train] PASS | P 20.72..107.39 m | incipient_ramp @ 76 (8.18..31.26 L/s)
+S0055 [train] PASS | P 9.05..104.34 m | abrupt @ 93 (9.60..14.89 L/s)
+S0056 [train] PASS | P 8.69..100.37 m | incipient_ramp @ 288 (7.39..27.83 L/s)
+S0057 [train] PASS | P 8.22..101.37 m | incipient_ramp @ 96 (3.54..7.95 L/s)
+S0058 [train] PASS | P 8.48..104.74 m | abrupt @ 73 (15.92..17.17 L/s)
+S0059 [train] PASS | P 8.84..105.30 m | abrupt @ 170 (12.50..20.93 L/s)
+S0060 [train] PASS | P 9.24..103.16 m | incipient_ramp @ 120 (6.88..24.06 L/s)
+S0061 [train] PASS | P 18.02..107.15 m | abrupt @ 25 (13.35..18.27 L/s)
+S0062 [train] PASS | P 20.98..108.02 m | abrupt @ 136 (16.18..19.32 L/s)
+S0063 [train] PASS | P 8.24..106.64 m | abrupt @ 28 (5.43..7.00 L/s)
+S0064 [train] PASS | P 8.25..105.35 m | incipient_ramp @ 155 (0.82..3.50 L/s)
+S0065 [train] PASS | P 11.55..106.81 m | abrupt @ 124 (7.36..8.86 L/s)
+S0066 [train] PASS | P 8.08..106.78 m | abrupt @ 72 (16.52..29.34 L/s)
+S0067 [train] PASS | P 8.13..105.87 m | abrupt @ 52 (19.09..30.93 L/s)
+S0068 [train] PASS | P 17.71..110.31 m | abrupt @ 59 (1.97..3.50 L/s)
+S0069 [train] PASS | P 8.34..99.13 m | abrupt @ 221 (7.23..9.71 L/s)
+S0070 [train] PASS | P 6.99..102.82 m | abrupt @ 32 (9.73..13.47 L/s)
+S0071 [train] PASS | P 15.64..106.86 m | abrupt @ 242 (6.11..7.80 L/s)
+S0072 [train] PASS | P 8.06..104.33 m | incipient_ramp @ 183 (4.45..18.32 L/s)
+S0073 [train] PASS | P 8.44..103.33 m | abrupt @ 232 (3.70..5.03 L/s)
+S0074 [train] PASS | P 8.16..107.38 m | abrupt @ 193 (21.41..24.57 L/s)
+S0075 [train] PASS | P 8.76..103.01 m | incipient_ramp @ 191 (5.18..20.66 L/s)
+S0076 [train] PASS | P 8.18..104.05 m | abrupt @ 209 (2.79..3.09 L/s)
+S0077 [train] PASS | P 15.56..104.85 m | incipient_ramp @ 326 (2.71..14.13 L/s)
+S0078 [train] PASS | P 8.44..103.46 m | abrupt @ 325 (1.38..1.71 L/s)
+S0079 [train] PASS | P 14.03..104.91 m | incipient_ramp @ 208 (4.41..19.33 L/s)
+S0080 [train] PASS | P 18.78..110.59 m | abrupt @ 180 (21.57..22.71 L/s)
+S0081 [train] PASS | P 15.64..111.03 m | incipient_ramp @ 243 (0.32..1.45 L/s)
+S0082 [train] PASS | P 17.09..104.99 m | abrupt @ 405 (7.71..9.92 L/s)
+S0083 [train] PASS | P 11.56..106.56 m | abrupt @ 231 (2.45..3.01 L/s)
+S0084 [train] PASS | P 11.42..107.09 m | abrupt @ 247 (3.82..4.41 L/s)
+S0085 [train] PASS | P 14.50..106.01 m | abrupt @ 400 (1.17..1.57 L/s)
+S0086 [train] PASS | P 9.26..105.46 m | abrupt @ 189 (15.69..20.78 L/s)
+S0087 [train] PASS | P 8.43..102.09 m | abrupt @ 345 (2.86..3.17 L/s)
+S0088 [train] PASS | P 8.95..102.53 m | abrupt @ 256 (12.76..16.05 L/s)
+S0089 [train] PASS | P 8.21..102.86 m | abrupt @ 344 (17.58..19.44 L/s)
+S0090 [train] PASS | P 8.99..106.50 m | abrupt @ 337 (11.47..14.14 L/s)
+S0091 [train] PASS | P 8.09..105.14 m | abrupt @ 269 (9.26..11.23 L/s)
+S0092 [train] PASS | P 16.34..107.99 m | incipient_ramp @ 367 (0.61..2.61 L/s)
+S0093 [train] PASS | P 8.32..104.51 m | abrupt @ 373 (7.19..7.90 L/s)
+S0094 [train] PASS | P 13.07..108.13 m | abrupt @ 392 (6.44..8.57 L/s)
+S0095 [train] PASS | P 6.95..104.53 m | incipient_ramp @ 6 (1.81..7.23 L/s)
+S0096 [train] PASS | P 15.90..104.49 m | incipient_ramp @ 383 (2.63..10.47 L/s)
+S0097 [train] PASS | P 7.42..102.92 m | abrupt @ 14 (11.84..19.62 L/s)
+S0098 [train] PASS | P 9.26..103.97 m | abrupt @ 191 (15.34..17.15 L/s)
+S0099 [train] PASS | P 8.72..98.62 m | abrupt @ 32 (8.61..10.29 L/s)
+S0100 [train] PASS | P 10.50..106.06 m | abrupt @ 183 (22.15..23.27 L/s)
+S0101 [train] PASS | P 8.60..103.92 m | abrupt @ 93 (3.55..6.56 L/s)
+S0102 [train] PASS | P 8.80..102.32 m | abrupt @ 228 (2.21..2.26 L/s)
+S0103 [train] PASS | P 8.04..105.26 m | incipient_ramp @ 87 (1.74..8.22 L/s)
+S0104 [train] PASS | P 8.06..103.37 m | abrupt @ 41 (1.00..1.56 L/s)
+S0105 [train] PASS | P 14.78..103.85 m | abrupt @ 155 (2.93..3.74 L/s)
+S0106 [train] PASS | P 5.93..103.96 m | abrupt @ 221 (13.28..17.59 L/s)
+S0107 [train] PASS | P 13.50..107.70 m | abrupt @ 155 (14.11..20.19 L/s)
+S0108 [train] PASS | P 8.70..106.84 m | incipient_ramp @ 373 (0.26..1.11 L/s)
+S0109 [train] PASS | P 7.99..102.32 m | abrupt @ 52 (1.52..4.02 L/s)
+S0110 [train] PASS | P 18.41..110.56 m | abrupt @ 6 (19.38..25.56 L/s)
+S0111 [train] PASS | P 8.40..104.64 m | incipient_ramp @ 221 (1.28..6.79 L/s)
+S0112 [train] PASS | P 16.19..107.58 m | incipient_ramp @ 228 (2.85..11.75 L/s)
+S0113 [train] PASS | P 8.65..106.34 m | incipient_ramp @ 76 (0.42..1.92 L/s)
+S0114 [train] PASS | P 10.09..104.78 m | abrupt @ 322 (12.26..14.06 L/s)
+S0115 [train] PASS | P 9.52..106.15 m | abrupt @ 93 (18.25..23.97 L/s)
+S0116 [train] PASS | P 8.65..103.43 m | incipient_ramp @ 28 (6.12..25.98 L/s)
+S0117 [train] PASS | P 8.83..100.56 m | abrupt @ 231 (4.45..6.22 L/s)
+S0118 [train] PASS | P 8.07..101.64 m | abrupt @ 32 (22.55..29.39 L/s)
+S0119 [train] PASS | P 10.21..107.81 m | abrupt @ 96 (11.36..23.68 L/s)
+S0120 [train] PASS | P 9.34..108.16 m | abrupt @ 344 (1.94..2.13 L/s)
+S0121 [train] PASS | P 18.80..106.98 m | abrupt @ 209 (3.13..3.65 L/s)
+S0122 [train] PASS | P 8.46..103.86 m | abrupt @ 93 (24.45..25.87 L/s)
+S0123 [train] PASS | P 9.21..105.93 m | incipient_ramp @ 95 (0.27..1.29 L/s)
+S0124 [train] PASS | P 8.88..105.39 m | abrupt @ 32 (31.64..37.18 L/s)
+S0125 [train] PASS | P 8.77..107.94 m | abrupt @ 14 (18.16..27.94 L/s)
+S0126 [train] PASS | P 8.96..104.93 m | incipient_ramp @ 209 (5.31..19.39 L/s)
+S0127 [train] PASS | P 15.64..106.38 m | abrupt @ 189 (9.08..10.38 L/s)
+S0128 [train] PASS | P 8.27..107.31 m | abrupt @ 107 (4.42..6.34 L/s)
+S0129 [train] PASS | P 8.79..105.96 m | incipient_ramp @ 209 (0.62..2.79 L/s)
+S0130 [train] PASS | P 7.63..107.00 m | abrupt @ 6 (18.94..28.32 L/s)
+S0131 [train] PASS | P 20.72..107.19 m | incipient_ramp @ 76 (6.26..24.73 L/s)
+S0132 [train] PASS | P 8.70..102.81 m | abrupt @ 242 (12.39..18.69 L/s)
+S0133 [train] PASS | P 8.92..105.36 m | incipient_ramp @ 41 (0.45..1.69 L/s)
+S0134 [train] PASS | P 14.63..106.70 m | abrupt @ 247 (14.52..16.96 L/s)
+S0135 [train] PASS | P 15.64..106.86 m | incipient_ramp @ 136 (0.44..1.99 L/s)
+S0136 [train] PASS | P 9.01..102.54 m | abrupt @ 50 (0.94..1.56 L/s)
+S0137 [train] PASS | P 18.43..106.76 m | abrupt @ 32 (9.93..11.58 L/s)
+S0138 [train] PASS | P 8.11..103.93 m | abrupt @ 76 (23.19..27.77 L/s)
+S0139 [train] PASS | P 8.59..99.97 m | abrupt @ 367 (9.36..12.72 L/s)
+S0140 [train] PASS | P 21.23..107.02 m | incipient_ramp @ 242 (0.74..3.06 L/s)
+S0141 [train] PASS | P 4.52..104.73 m | abrupt @ 72 (12.74..25.85 L/s)
+S0142 [train] PASS | P 21.03..107.10 m | abrupt @ 247 (2.32..2.44 L/s)
+S0143 [train] PASS | P 18.36..107.21 m | abrupt @ 344 (9.79..11.57 L/s)
+S0144 [train] PASS | P 9.37..104.84 m | abrupt @ 134 (3.04..3.69 L/s)
+S0145 [train] PASS | P 8.82..107.59 m | abrupt @ 120 (0.92..1.43 L/s)
+S0146 [train] PASS | P 21.54..109.14 m | abrupt @ 269 (7.28..8.72 L/s)
+S0147 [train] PASS | P 15.64..108.99 m | abrupt @ 221 (3.99..5.55 L/s)
+S0148 [train] PASS | P 8.04..103.47 m | abrupt @ 183 (20.51..22.39 L/s)
+S0149 [train] PASS | P 8.99..105.40 m | incipient_ramp @ 134 (4.28..17.45 L/s)
+S0150 [train] PASS | P 13.76..106.07 m | abrupt @ 96 (2.63..3.45 L/s)
+S0151 [train] PASS | P 7.75..103.11 m | abrupt @ 41 (14.16..26.16 L/s)
+S0152 [val] PASS | P 8.30..106.30 m | abrupt @ 125 (8.56..11.43 L/s)
+S0153 [val] PASS | P 11.05..104.48 m | abrupt @ 180004 (18.31..19.76 L/s)
+S0154 [val] PASS | P 11.78..107.10 m | incipient_ramp @ 149 (3.09..15.28 L/s)
+S0155 [val] PASS | P 8.73..103.41 m | abrupt @ 294 (11.91..13.49 L/s)
+S0156 [val] PASS | P 8.04..102.32 m | incipient_ramp @ 60 (6.89..19.17 L/s)
+S0157 [val] PASS | P 8.79..106.26 m | abrupt @ 220 (1.39..1.99 L/s)
+S0158 [val] PASS | P 17.23..109.18 m | incipient_ramp @ 197 (1.26..5.05 L/s)
+S0159 [val] PASS | P 8.61..102.74 m | abrupt @ 364 (1.14..1.70 L/s)
+S0160 [val] PASS | P 13.08..102.82 m | abrupt @ 218 (6.32..6.87 L/s)
+S0161 [val] PASS | P 18.62..104.84 m | abrupt @ 256001 (2.16..2.33 L/s)
+S0162 [val] PASS | P 15.64..106.83 m | abrupt @ 382 (9.59..10.57 L/s)
+S0163 [val] PASS | P 2.28..103.25 m | abrupt @ 60 (8.17..21.83 L/s)
+S0164 [val] PASS | P 20.87..109.55 m | abrupt @ 294 (5.23..5.59 L/s)
+S0165 [val] PASS | P 8.16..101.93 m | abrupt @ 149 (7.25..8.75 L/s)
+S0166 [val] PASS | P 19.20..107.78 m | incipient_ramp @ 220 (4.50..15.85 L/s)
+S0167 [val] PASS | P 8.65..104.44 m | incipient_ramp @ 180004 (5.64..19.92 L/s)
+S0168 [val] PASS | P 9.33..103.36 m | abrupt @ 125 (2.08..2.74 L/s)
+S0169 [val] PASS | P 15.16..106.55 m | abrupt @ 197 (9.01..10.94 L/s)
+S0170 [val] PASS | P 12.73..103.02 m | incipient_ramp @ 256001 (3.27..13.57 L/s)
+S0171 [val] PASS | P 15.64..106.20 m | abrupt @ 256001 (4.35..4.69 L/s)
+S0172 [val] PASS | P 8.81..103.55 m | abrupt @ 197 (17.46..20.29 L/s)
+S0173 [val] PASS | P 8.45..104.84 m | abrupt @ 294 (24.45..25.53 L/s)
+S0174 [val] PASS | P 8.04..105.42 m | incipient_ramp @ 60 (1.92..6.86 L/s)
+S0175 [val] PASS | P 13.25..106.57 m | incipient_ramp @ 294 (0.39..1.58 L/s)
+S0176 [test] PASS | P 15.64..108.53 m | abrupt @ 91 (15.43..21.66 L/s)
+S0177 [test] PASS | P 19.82..106.44 m | incipient_ramp @ 46001 (3.28..15.90 L/s)
+S0178 [test] PASS | P 8.21..102.65 m | abrupt @ 274 (2.67..3.46 L/s)
+S0179 [test] PASS | P 13.80..106.32 m | incipient_ramp @ 109 (0.26..1.31 L/s)
+S0180 [test] PASS | P 10.18..107.10 m | abrupt @ 284 (2.56..2.67 L/s)
+S0181 [test] PASS | P 15.27..105.49 m | abrupt @ 45 (13.88..16.90 L/s)
+S0182 [test] PASS | P 10.79..107.35 m | incipient_ramp @ 408 (2.71..12.43 L/s)
+S0183 [test] PASS | P 17.08..106.68 m | incipient_ramp @ 215 (6.58..21.84 L/s)
+S0184 [test] PASS | P 9.37..105.71 m | incipient_ramp @ 356 (5.49..14.34 L/s)
+S0185 [test] PASS | P 14.66..107.67 m | abrupt @ 250 (10.33..11.18 L/s)
+S0186 [test] PASS | P 14.06..106.70 m | abrupt @ 372 (11.00..13.64 L/s)
+S0187 [test] PASS | P 8.21..102.53 m | incipient_ramp @ 46001 (3.11..12.95 L/s)
+S0188 [test] PASS | P 8.46..105.02 m | incipient_ramp @ 109 (1.65..7.28 L/s)
+S0189 [test] PASS | P 21.01..107.84 m | incipient_ramp @ 215 (4.71..16.91 L/s)
+S0190 [test] PASS | P 9.01..103.66 m | abrupt @ 274 (3.53..3.77 L/s)
+S0191 [test] PASS | P 14.41..106.05 m | abrupt @ 274 (7.85..9.61 L/s)
+S0192 [test] PASS | P 8.62..105.59 m | abrupt @ 215 (10.19..12.01 L/s)
+S0193 [test] PASS | P 15.97..107.99 m | incipient_ramp @ 45 (4.44..17.92 L/s)
+S0194 [test] PASS | P 8.11..101.33 m | incipient_ramp @ 215 (5.27..20.43 L/s)
+S0195 [test] PASS | P 17.01..105.26 m | abrupt @ 284 (1.33..1.37 L/s)
+S0196 [test] PASS | P 8.65..105.35 m | abrupt @ 356 (12.25..17.30 L/s)
+S0197 [test] PASS | P 8.74..104.93 m | abrupt @ 109 (7.94..12.15 L/s)
+S0198 [test] PASS | P 17.44..106.85 m | incipient_ramp @ 408 (2.03..9.11 L/s)
+S0199 [test] PASS | P 14.47..109.31 m | incipient_ramp @ 109 (0.62..3.06 L/s)
+Saved DL dataset bundle: C:\Users\msi\Documents\Codex\2026-12-26\new-chat\Projet_irrigation_V2\simulation_outputs\balerma_dl_dataset.npz | X_noisy=(200, 673, 40) | splits={'train': 140, 'val': 30, 'test': 30}
+{
+  "mode": "dl",
+  "demand_model": "pda",
+  "status": "PASS",
+  "planned_scenarios": 200,
+  "successful_scenarios": 200,
+  "failed_scenarios": [],
+  "number_pressure_sensors": 24,
+  "number_flow_sensors": 16,
+  "total_sensors": 40,
+  "time_points_per_scenario": 673,
+  "rows": 5384000,
+  "rows_are_tensor_observations": true,
+  "clean_csv_written": true,
+  "noisy_csv_written": true,
+  "accepted_split_counts": {
+    "train": 140,
+    "val": 30,
+    "test": 30
+  },
+  "sensor_readings_sha256": "cffd5e2a9a5fffe2af70d64b85635b0a5ebe727e70fe7111f79c173690b2df13",
+  "dl_dataset_npz_sha256": "d240bd317bd9c1f290a1765aed1f0f459d3ac91a5aa4170ff21aa2bdae0f408c",
+  "source_sha256_before_and_after": "3b82e6ec7185c2d3bc6fe678b8add166a1a1d6f9a92d31bfacdddbc18c55b09f",
+  "solver_version_code": 20200,
+  "solver_file_sha256": "87fd7456a0b3ada99938e3e581b487248d9312f87a0e00eef56575169159e01d",
+  "numpy_version": "2.4.4",
+  "python_version": "3.11.9",
+  "simulation_start_is_historical": false
+}

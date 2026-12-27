@@ -1,0 +1,20 @@
+{
+  "state": "DATA_VERIFIED_NOTEBOOK_FAILED",
+  "utc": "2026-12-26T23:16:12.498164+00:00",
+  "target": "C:\\Users\\msi\\Documents\\Codex\\2026-12-26\\new-chat\\Projet_irrigation_V2",
+  "source": "C:\\Users\\msi\\Documents\\Codex\\2026-12-26\\new-chat\\Projet_irrigation",
+  "source_files_verified": 23,
+  "planned_scenarios": 200,
+  "seed": 42,
+  "source_copy_verified": true,
+  "simulation_executed": true,
+  "verification_executed": true,
+  "notebook_executed": false,
+  "simulation_exit_code": 0,
+  "verification_exit_code": 0,
+  "verification_status": "PASS",
+  "successful_scenarios": 200,
+  "failed_scenarios": 0,
+  "actual_sensor_observations": 5384000,
+  "notebook_exit_code": 1
+}

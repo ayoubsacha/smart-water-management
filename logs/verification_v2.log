@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "all_checks_pass": true,
+  "checks": {
+    "run_is_dl_simulated": true,
+    "plan_matches_status": true,
+    "sensor_metadata_unique": true,
+    "original_model_checksum": true,
+    "accepted_ids": true,
+    "tensor_shapes": true,
+    "finite_values": true,
+    "report_grid_7days_15min": true,
+    "sensor_mapping": true,
+    "24_pressure_16_flow": true,
+    "active_binary_and_flow": true,
+    "has_leak_consistent": true,
+    "labels_normal": true,
+    "labels_locations": true,
+    "plan_matches_tensors": true,
+    "active_windows_match_plan": true,
+    "junction_holdout": true,
+    "each_split_contains_both_classes": true,
+    "graph_structure": true,
+    "sensor_graph_mapping": true,
+    "summary_tensor_count": true,
+    "npz_hash": true,
+    "input_patterns_reproducibility": true,
+    "sensor_readings.csv_full_grid_and_values": true,
+    "sensor_readings_noisy.csv_full_grid_and_values": true,
+    "ground_truth/leak_flow_timeseries.csv_complete": true,
+    "reports/hydraulic_quality_timeseries.csv_complete": true
+  },
+  "planned_scenarios": 200,
+  "successful_scenarios": 200,
+  "failed_scenarios": 0,
+  "failure_details": [],
+  "tensor_shape": [
+    200,
+    673,
+    40
+  ],
+  "actual_sensor_observations": 5384000,
+  "csv_actual_rows": {
+    "sensor_readings.csv": 5384000,
+    "sensor_readings_noisy.csv": 5384000
+  },
+  "split_counts": {
+    "train": {
+      "scenarios": 140,
+      "normal": 28,
+      "leak": 112,
+      "distinct_leak_junctions": 58,
+      "positive_timesteps": 6444,
+      "timesteps": 94220
+    },
+    "val": {
+      "scenarios": 30,
+      "normal": 6,
+      "leak": 24,
+      "distinct_leak_junctions": 11,
+      "positive_timesteps": 1408,
+      "timesteps": 20190
+    },
+    "test": {
+      "scenarios": 30,
+      "normal": 6,
+      "leak": 24,
+      "distinct_leak_junctions": 11,
+      "positive_timesteps": 1360,
+      "timesteps": 20190
+    }
+  },
+  "ranges": {
+    "pressure_clean_mH2O": [
+      11.171052932739258,
+      110.50332641601562
+    ],
+    "flow_clean_Lps": [
+      -599.8831787109375,
+      290.7757263183594
+    ],
+    "pressure_noisy_mH2O": [
+      11.098127365112305,
+      110.60134887695312
+    ],
+    "flow_noisy_Lps": [
+      -618.8878173828125,
+      298.591552734375
+    ],
+    "negative_signed_flow_rows_clean": 819843,
+    "active_positive_timesteps": 9212
+  },
+  "is_simulated": true,
+  "no_real_detection_validation": true,
+  "tensor_sha256": "d240bd317bd9c1f290a1765aed1f0f459d3ac91a5aa4170ff21aa2bdae0f408c"
+}

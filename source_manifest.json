@@ -1,0 +1,115 @@
+{
+  "source": "C:\\Users\\msi\\Documents\\Codex\\2026-12-26\\new-chat\\Projet_irrigation",
+  "original_public_files": {
+    "catalog.md": {
+      "bytes": 25773,
+      "sha256": "7ffb8d5e5f3c9c2de60321af63c397f6a7a388e4a0262c1e2067ba221bb96edf"
+    },
+    "dataset_catalog.csv": {
+      "bytes": 54060,
+      "sha256": "1688568a22009b9720251bd643a0a8807278e0da8ac521391767dadf1a0e66b0"
+    },
+    "irrigation_demand/arnesano/dataset_zone_1.csv": {
+      "bytes": 4858660,
+      "sha256": "994ae706bf45d83bccfbc77c97977bccf44f7bef939d468d9c1458c680ed2bd3"
+    },
+    "irrigation_demand/arnesano/dataset_zone_2.csv": {
+      "bytes": 4839550,
+      "sha256": "28cb63167aa3648a8b360fe33c8bcf2d54e42b33454557b4cb47ead541d0c4e5"
+    },
+    "irrigation_demand/arnesano/dataset_zone_3.csv": {
+      "bytes": 4814575,
+      "sha256": "a8d198e01256660f8b43603d2df829382345c640a1d1da497f638a232c612372"
+    },
+    "irrigation_demand/arnesano/dataset_zone_4.csv": {
+      "bytes": 4868178,
+      "sha256": "503952454fec2358eb99470ea74e3d7971ddb5d047b6257dbb16f96ad3d41cae"
+    },
+    "irrigation_demand/arnesano/dataset_zone_5.csv": {
+      "bytes": 4840176,
+      "sha256": "c632e23027bee549e55b84d326cd27577ab92b0cf6265f3dfb5549f225e2c37c"
+    },
+    "irrigation_demand/arnesano/preprocessed/dataset_zone_1_preprocessed.csv": {
+      "bytes": 1760164,
+      "sha256": "e3c8ce709e89d1a7944bfbcfc0120a2f0166b4198cdf390efad659fd3acb9a89"
+    },
+    "irrigation_demand/arnesano/preprocessed/dataset_zone_2_preprocessed.csv": {
+      "bytes": 2164170,
+      "sha256": "7436f9d1b03da0dd4a76cf2005e9ded38881d88d6b85c7f20cf7a3dc561ee5ac"
+    },
+    "irrigation_demand/arnesano/preprocessed/dataset_zone_4_preprocessed.csv": {
+      "bytes": 2333917,
+      "sha256": "166d58fbf442a0656621923c5c47c8495a4a19ad362be9daa0b83ccbfaa3ebfe"
+    },
+    "irrigation_demand/arnesano/preprocessed/dataset_zone_5_preprocessed.csv": {
+      "bytes": 2159346,
+      "sha256": "305260f0d48a121a1f145fba772a2546df950af0aa8c74c87f526ecc3dc91f4e"
+    },
+    "irrigation_demand/doukkala/festfao_irr_2017.tif": {
+      "bytes": 28018094,
+      "sha256": "b06df12887f797ab2495be0ddb0fdc4ad714de2b0033ebf22c8f4b2c562adb34"
+    },
+    "network_models/Balerma.inp": {
+      "bytes": 137640,
+      "sha256": "3b82e6ec7185c2d3bc6fe678b8add166a1a1d6f9a92d31bfacdddbc18c55b09f"
+    },
+    "README.md": {
+      "bytes": 1891,
+      "sha256": "7d9ffa2e1aed14e5e7932422265c74dedef442e6bc58db6ddc202d85c69bd825"
+    },
+    "scripts/audit_arnesano.py": {
+      "bytes": 7394,
+      "sha256": "ab81f335fe764302db82d3ddd9be22ebc3545077306859d17b859593ddb27d97"
+    },
+    "scripts/build_catalog.py": {
+      "bytes": 22190,
+      "sha256": "76baf753c7b4af9ec443d429099ec47f39d61fae00591d31adc6f1d327814d4f"
+    },
+    "scripts/verify_delivery.py": {
+      "bytes": 6031,
+      "sha256": "bec4a0c8f302bda779fb3c3aa469ff6312a63528ed38fc7f57bb1680436fc992"
+    },
+    "sensor_data/arnesano/MEASUREMENT_all.csv": {
+      "bytes": 26603330,
+      "sha256": "4b269a080ccdf81fdb59a44dd053b534587df7e9c173e77f6d4bfdff4653691a"
+    },
+    "sensor_data/arnesano/raw_actuators.csv": {
+      "bytes": 140413377,
+      "sha256": "3ca3cfd3788430de96d14a1f71139daa88aa40426d2c2aa647e562c90a473857"
+    },
+    "sources/arnesano_documentation/DATA_DICTIONARY.md": {
+      "bytes": 16629,
+      "sha256": "23aaa907ac86d5132a5cfa195b9cfc5b6ffe92af32e4d5d6d70ae631babc2ab1"
+    },
+    "sources/arnesano_documentation/README.md": {
+      "bytes": 16373,
+      "sha256": "184e986b5693090b52a76a5baf3d2767a4c5d556304e280854961a8245ff36b4"
+    },
+    "sources/arnesano_mendeley_v2.zip": {
+      "bytes": 44483799,
+      "sha256": "a6043b8e44db7adfdfc5a7f5ff8157a0ed38d29a861a1555dcd73d0cec9853e8"
+    },
+    "sources/local_audit.json": {
+      "bytes": 41019,
+      "sha256": "deb926fe91033ae69c875381b18c02cccaedb4320959d006b37b1bd697c12518"
+    }
+  },
+  "solver_support_files": {
+    "epanet22.dll": {
+      "bytes": 349184,
+      "sha256": "87fd7456a0b3ada99938e3e581b487248d9312f87a0e00eef56575169159e01d"
+    },
+    "PROVENANCE.md": {
+      "bytes": 1446,
+      "sha256": "c28c24e72e26b84f96cbcdf33feabba3f86de8307f6ba9caf4808901397e6f46"
+    },
+    "WNTR_LICENSE.md": {
+      "bytes": 4893,
+      "sha256": "926dffd7ad1325a9f381adab7d7a103a0e38211e09b4ca88a02ef8119d5205ae"
+    }
+  },
+  "source_files_count": 23,
+  "source_bytes": 272486336,
+  "original_balerma_sha256": "3b82e6ec7185c2d3bc6fe678b8add166a1a1d6f9a92d31bfacdddbc18c55b09f",
+  "copied_v1_simulation_results": false
+}

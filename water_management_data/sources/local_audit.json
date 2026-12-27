@@ -1,0 +1,1463 @@
+{
+  "archive": "sources\\arnesano_mendeley_v2.zip",
+  "archive_bytes": 44483799,
+  "archive_sha256": "a6043b8e44db7adfdfc5a7f5ff8157a0ed38d29a861a1555dcd73d0cec9853e8",
+  "files": [
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_irrigation_actuators/raw_nominal_flow_rates.csv",
+      "source_bytes": 606,
+      "source_rows": 10,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "",
+        "fk_iot_node",
+        "fk_channel",
+        "nominal_flow_rate",
+        "content",
+        "type",
+        "pk_company",
+        "unit"
+      ],
+      "missing_empty_cells": {
+        "": 0,
+        "fk_iot_node": 0,
+        "fk_channel": 0,
+        "nominal_flow_rate": 0,
+        "content": 0,
+        "type": 0,
+        "pk_company": 0,
+        "unit": 0
+      },
+      "date_bounds_local": {},
+      "is_raw_values": {},
+      "device_counts": {
+        "AFIRR00001": 4,
+        "AIRR00001": 1,
+        "AIRR00002": 1,
+        "AIRR00003": 1,
+        "AIRR00004": 1,
+        "AIRR00005": 1,
+        "AIRR00006": 1
+      },
+      "status": "small-file exception; original archive only"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_irrigation_actuators/raw_actuators.csv",
+      "source_bytes": 140413377,
+      "source_rows": 3055944,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "time",
+        "value",
+        "fk_iot_node",
+        "fk_channel",
+        "is_raw",
+        "open"
+      ],
+      "missing_empty_cells": {
+        "time": 0,
+        "value": 0,
+        "fk_iot_node": 0,
+        "fk_channel": 0,
+        "is_raw": 0,
+        "open": 0
+      },
+      "date_bounds_local": {
+        "time": [
+          "2025-02-17 15:45:00",
+          "2025-10-13 12:22:00"
+        ]
+      },
+      "is_raw_values": {
+        "True": 584717,
+        "False": 2471227
+      },
+      "device_counts": {
+        "AIRR00004": 342517,
+        "AFIRR00001": 1315660,
+        "AIRR00001": 274321,
+        "AIRR00002": 280836,
+        "AIRR00003": 280922,
+        "AIRR00005": 280836,
+        "AIRR00006": 280852
+      },
+      "delivered_rows": 3055944,
+      "delivered_bytes": 140413377,
+      "delivered_path": "sensor_data/arnesano/raw_actuators.csv",
+      "sha256": "3ca3cfd3788430de96d14a1f71139daa88aa40426d2c2aa647e562c90a473857",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_irrigation_actuators/raw_measurements.csv",
+      "source_bytes": 255415996,
+      "source_rows": 6034225,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "value",
+        "time",
+        "is_raw",
+        "fk_iot_node"
+      ],
+      "missing_empty_cells": {
+        "value": 0,
+        "time": 0,
+        "is_raw": 0,
+        "fk_iot_node": 0
+      },
+      "date_bounds_local": {
+        "time": [
+          "2025-02-10 12:31:00",
+          "2025-09-26 16:31:00"
+        ]
+      },
+      "is_raw_values": {
+        "True": 486672,
+        "False": 5547553
+      },
+      "device_counts": {
+        "SUT00001": 328472,
+        "SNPK00001_CE": 328561,
+        "SNPK00001_PH": 302556,
+        "SUI00001": 91205,
+        "STI00001": 93818,
+        "SUT00003": 325576,
+        "SNPK00003_PH": 319867,
+        "SNPK00003_CE": 325658,
+        "SUT00004": 325576,
+        "SNPK00004_PH": 299662,
+        "SNPK00004_CE": 325638,
+        "SUT00005": 325570,
+        "SNPK00005_PH": 324456,
+        "SNPK00005_CE": 325652,
+        "SUT00002": 325575,
+        "SNPK00002_PH": 299659,
+        "SNPK00002_CE": 325657,
+        "SV00001": 181107,
+        "SUE00001": 157106,
+        "STE00001": 98090,
+        "SUT00006": 210193,
+        "SNPK00006_PH": 184284,
+        "SNPK00006_CE": 210287
+      },
+      "status": "source-only overlapping/alternate view; preserved in original archive"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_sensor/MEASUREMENT_ste.csv",
+      "source_bytes": 1013049,
+      "source_rows": 19138,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "#",
+        "pk_measurement",
+        "value",
+        "uncalibrated_value",
+        "humidity_percentage",
+        "unit_of_measure",
+        "measurement_date",
+        "fk_iot_node"
+      ],
+      "missing_empty_cells": {
+        "#": 0,
+        "pk_measurement": 0,
+        "value": 0,
+        "uncalibrated_value": 0,
+        "humidity_percentage": 19138,
+        "unit_of_measure": 19138,
+        "measurement_date": 0,
+        "fk_iot_node": 0
+      },
+      "date_bounds_local": {
+        "measurement_date": [
+          "2025-07-07 07:17:43",
+          "2025-09-13 10:06:37"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {
+        "STE00001": 19138
+      },
+      "status": "source-only overlapping/alternate view; preserved in original archive"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_sensor/MEASUREMENT_sue.csv",
+      "source_bytes": 1014535,
+      "source_rows": 19145,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "#",
+        "pk_measurement",
+        "value",
+        "uncalibrated_value",
+        "humidity_percentage",
+        "unit_of_measure",
+        "measurement_date",
+        "fk_iot_node"
+      ],
+      "missing_empty_cells": {
+        "#": 0,
+        "pk_measurement": 0,
+        "value": 0,
+        "uncalibrated_value": 0,
+        "humidity_percentage": 19145,
+        "unit_of_measure": 19145,
+        "measurement_date": 0,
+        "fk_iot_node": 0
+      },
+      "date_bounds_local": {
+        "measurement_date": [
+          "2025-05-27 07:41:42",
+          "2025-09-13 10:06:37"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {
+        "SUE00001": 19145
+      },
+      "status": "source-only overlapping/alternate view; preserved in original archive"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_sensor/MEASUREMENT_sut.csv",
+      "source_bytes": 2820460,
+      "source_rows": 55272,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "#",
+        "pk_measurement",
+        "value",
+        "uncalibrated_value",
+        "humidity_percentage",
+        "unit_of_measure",
+        "measurement_date",
+        "fk_iot_node"
+      ],
+      "missing_empty_cells": {
+        "#": 0,
+        "pk_measurement": 0,
+        "value": 0,
+        "uncalibrated_value": 55272,
+        "humidity_percentage": 0,
+        "unit_of_measure": 55272,
+        "measurement_date": 0,
+        "fk_iot_node": 0
+      },
+      "date_bounds_local": {
+        "measurement_date": [
+          "2025-02-10 13:58:18",
+          "2025-09-26 16:31:40"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {
+        "SUT00001": 10750,
+        "SUT00003": 10110,
+        "SUT00004": 10936,
+        "SUT00005": 12170,
+        "SUT00002": 10487,
+        "SUT00006": 819
+      },
+      "status": "source-only overlapping/alternate view; preserved in original archive"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_sensor/MEASUREMENT_sui.csv",
+      "source_bytes": 4432181,
+      "source_rows": 82950,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "#",
+        "pk_measurement",
+        "value",
+        "uncalibrated_value",
+        "humidity_percentage",
+        "unit_of_measure",
+        "measurement_date",
+        "fk_iot_node"
+      ],
+      "missing_empty_cells": {
+        "#": 0,
+        "pk_measurement": 0,
+        "value": 0,
+        "uncalibrated_value": 0,
+        "humidity_percentage": 82950,
+        "unit_of_measure": 82950,
+        "measurement_date": 0,
+        "fk_iot_node": 0
+      },
+      "date_bounds_local": {
+        "measurement_date": [
+          "2025-07-23 08:12:52",
+          "2025-09-24 16:16:56"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {
+        "SUI00001": 82950
+      },
+      "status": "source-only overlapping/alternate view; preserved in original archive"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_sensor/MEASUREMENT_ce.csv",
+      "source_bytes": 3860910,
+      "source_rows": 70432,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "#",
+        "pk_measurement",
+        "value",
+        "uncalibrated_value",
+        "humidity_percentage",
+        "unit_of_measure",
+        "measurement_date",
+        "fk_iot_node"
+      ],
+      "missing_empty_cells": {
+        "#": 0,
+        "pk_measurement": 0,
+        "value": 0,
+        "uncalibrated_value": 0,
+        "humidity_percentage": 70432,
+        "unit_of_measure": 70432,
+        "measurement_date": 0,
+        "fk_iot_node": 0
+      },
+      "date_bounds_local": {
+        "measurement_date": [
+          "2025-02-10 12:31:09",
+          "2025-09-26 16:31:40"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {
+        "SNPK00001_CE": 15098,
+        "SNPK00003_CE": 10615,
+        "SNPK00004_CE": 16160,
+        "SNPK00005_CE": 12590,
+        "SNPK00002_CE": 14101,
+        "SNPK00006_CE": 1868
+      },
+      "status": "source-only overlapping/alternate view; preserved in original archive"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_sensor/MEASUREMENT_sti.csv",
+      "source_bytes": 4427767,
+      "source_rows": 82951,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "#",
+        "pk_measurement",
+        "value",
+        "uncalibrated_value",
+        "humidity_percentage",
+        "unit_of_measure",
+        "measurement_date",
+        "fk_iot_node"
+      ],
+      "missing_empty_cells": {
+        "#": 0,
+        "pk_measurement": 0,
+        "value": 0,
+        "uncalibrated_value": 0,
+        "humidity_percentage": 82951,
+        "unit_of_measure": 82951,
+        "measurement_date": 0,
+        "fk_iot_node": 0
+      },
+      "date_bounds_local": {
+        "measurement_date": [
+          "2025-07-21 12:39:02",
+          "2025-09-24 16:16:56"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {
+        "STI00001": 82951
+      },
+      "status": "source-only overlapping/alternate view; preserved in original archive"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_sensor/MEASUREMENT_ph.csv",
+      "source_bytes": 8146962,
+      "source_rows": 147135,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "#",
+        "pk_measurement",
+        "value",
+        "uncalibrated_value",
+        "humidity_percentage",
+        "unit_of_measure",
+        "measurement_date",
+        "fk_iot_node"
+      ],
+      "missing_empty_cells": {
+        "#": 0,
+        "pk_measurement": 0,
+        "value": 0,
+        "uncalibrated_value": 0,
+        "humidity_percentage": 147135,
+        "unit_of_measure": 147135,
+        "measurement_date": 0,
+        "fk_iot_node": 0
+      },
+      "date_bounds_local": {
+        "measurement_date": [
+          "2025-02-11 08:37:02",
+          "2025-09-26 16:31:40"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {
+        "SNPK00001_PH": 27643,
+        "SNPK00003_PH": 27556,
+        "SNPK00004_PH": 27941,
+        "SNPK00005_PH": 26918,
+        "SNPK00002_PH": 27597,
+        "SNPK00006_PH": 9480
+      },
+      "status": "source-only overlapping/alternate view; preserved in original archive"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/01_raw_data/raw_sensor/MEASUREMENT_all.csv",
+      "source_bytes": 26603330,
+      "source_rows": 486894,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "#",
+        "pk_measurement",
+        "value",
+        "uncalibrated_value",
+        "humidity_percentage",
+        "unit_of_measure",
+        "measurement_date",
+        "fk_iot_node"
+      ],
+      "missing_empty_cells": {
+        "#": 0,
+        "pk_measurement": 0,
+        "value": 0,
+        "uncalibrated_value": 55272,
+        "humidity_percentage": 431622,
+        "unit_of_measure": 486894,
+        "measurement_date": 0,
+        "fk_iot_node": 0
+      },
+      "date_bounds_local": {
+        "measurement_date": [
+          "2025-02-10 12:31:09",
+          "2025-09-26 16:31:40"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {
+        "SUT00001": 10750,
+        "SNPK00001_CE": 15098,
+        "SNPK00001_PH": 27643,
+        "SUI00001": 82950,
+        "STI00001": 82951,
+        "SUT00003": 10110,
+        "SNPK00003_PH": 27556,
+        "SNPK00003_CE": 10615,
+        "SUT00004": 10936,
+        "SNPK00004_PH": 27941,
+        "SNPK00004_CE": 16160,
+        "SUT00005": 12170,
+        "SNPK00005_PH": 26918,
+        "SNPK00005_CE": 12590,
+        "SUT00002": 10487,
+        "SNPK00002_PH": 27597,
+        "SNPK00002_CE": 14101,
+        "SV00001": 9871,
+        "SUE00001": 19145,
+        "STE00001": 19138,
+        "SUT00006": 819,
+        "SNPK00006_PH": 9480,
+        "SNPK00006_CE": 1868
+      },
+      "delivered_rows": 486894,
+      "delivered_bytes": 26603330,
+      "delivered_path": "sensor_data/arnesano/MEASUREMENT_all.csv",
+      "sha256": "4b269a080ccdf81fdb59a44dd053b534587df7e9c173e77f6d4bfdff4653691a",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/irrigation_events/sector_statistics_report.csv",
+      "source_bytes": 463,
+      "source_rows": 5,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "sector",
+        "total_events",
+        "total_irrigation",
+        "total_fertigation",
+        "irrigation_optimal_start",
+        "irrigation_optimal_start_percent",
+        "fertigation_optimal_start",
+        "fertigation_optimal_start_percent",
+        "events_longer_2h",
+        "percent_longer_2h",
+        "events_longer_5h",
+        "percent_longer_5h"
+      ],
+      "missing_empty_cells": {
+        "sector": 0,
+        "total_events": 0,
+        "total_irrigation": 0,
+        "total_fertigation": 0,
+        "irrigation_optimal_start": 0,
+        "irrigation_optimal_start_percent": 0,
+        "fertigation_optimal_start": 0,
+        "fertigation_optimal_start_percent": 0,
+        "events_longer_2h": 0,
+        "percent_longer_2h": 0,
+        "events_longer_5h": 0,
+        "percent_longer_5h": 0
+      },
+      "date_bounds_local": {},
+      "is_raw_values": {},
+      "device_counts": {},
+      "status": "small-file exception; original archive only"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/irrigation_events/final_irrigation_events.csv",
+      "source_bytes": 71204,
+      "source_rows": 789,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "sector",
+        "start",
+        "end",
+        "initial_humidity",
+        "final_humidity",
+        "stop_reason",
+        "type",
+        "duration_hours"
+      ],
+      "missing_empty_cells": {
+        "sector": 0,
+        "start": 0,
+        "end": 0,
+        "initial_humidity": 0,
+        "final_humidity": 0,
+        "stop_reason": 0,
+        "type": 0,
+        "duration_hours": 0
+      },
+      "date_bounds_local": {
+        "start": [
+          "2025-02-17 16:10:00",
+          "2025-08-31 15:01:00"
+        ],
+        "end": [
+          "2025-02-17 16:25:00",
+          "2025-08-31 15:16:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "status": "small-file exception; original archive only"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/merged/dataset_zone_3.csv",
+      "source_bytes": 4814575,
+      "source_rows": 33259,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "outside_temperature",
+        "inside_temperature",
+        "outside_humidity",
+        "inside_humidity",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "liters_total"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "outside_temperature": 31174,
+        "inside_temperature": 24316,
+        "outside_humidity": 31167,
+        "inside_humidity": 24317,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 22652,
+        "ph": 5742,
+        "soil_moisture": 23159,
+        "irrigation_duration_minutes": 0,
+        "liters_total": 0
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-02-09 00:00:00",
+          "2025-09-27 23:00:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "delivered_rows": 33259,
+      "delivered_bytes": 4814575,
+      "delivered_path": "irrigation_demand/arnesano/dataset_zone_3.csv",
+      "sha256": "a8d198e01256660f8b43603d2df829382345c640a1d1da497f638a232c612372",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/merged/dataset_zone_1.csv",
+      "source_bytes": 4858660,
+      "source_rows": 33259,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "outside_temperature",
+        "inside_temperature",
+        "outside_humidity",
+        "inside_humidity",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "liters_total"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "outside_temperature": 31174,
+        "inside_temperature": 24316,
+        "outside_humidity": 31167,
+        "inside_humidity": 24317,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 18177,
+        "ph": 5701,
+        "soil_moisture": 22516,
+        "irrigation_duration_minutes": 0,
+        "liters_total": 0
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-02-09 00:00:00",
+          "2025-09-27 23:00:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "delivered_rows": 33259,
+      "delivered_bytes": 4858660,
+      "delivered_path": "irrigation_demand/arnesano/dataset_zone_1.csv",
+      "sha256": "994ae706bf45d83bccfbc77c97977bccf44f7bef939d468d9c1458c680ed2bd3",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/merged/dataset_zone_2.csv",
+      "source_bytes": 4839550,
+      "source_rows": 33259,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "outside_temperature",
+        "inside_temperature",
+        "outside_humidity",
+        "inside_humidity",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "liters_total"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "outside_temperature": 31174,
+        "inside_temperature": 24316,
+        "outside_humidity": 31167,
+        "inside_humidity": 24317,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 19169,
+        "ph": 5699,
+        "soil_moisture": 22784,
+        "irrigation_duration_minutes": 0,
+        "liters_total": 0
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-02-09 00:00:00",
+          "2025-09-27 23:00:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "delivered_rows": 33259,
+      "delivered_bytes": 4839550,
+      "delivered_path": "irrigation_demand/arnesano/dataset_zone_2.csv",
+      "sha256": "28cb63167aa3648a8b360fe33c8bcf2d54e42b33454557b4cb47ead541d0c4e5",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/merged/dataset_zone_5.csv",
+      "source_bytes": 4840176,
+      "source_rows": 33259,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "outside_temperature",
+        "inside_temperature",
+        "outside_humidity",
+        "inside_humidity",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "liters_total"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "outside_temperature": 31174,
+        "inside_temperature": 24316,
+        "outside_humidity": 31167,
+        "inside_humidity": 24317,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 20676,
+        "ph": 6375,
+        "soil_moisture": 21093,
+        "irrigation_duration_minutes": 0,
+        "liters_total": 0
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-02-09 00:00:00",
+          "2025-09-27 23:00:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "delivered_rows": 33259,
+      "delivered_bytes": 4840176,
+      "delivered_path": "irrigation_demand/arnesano/dataset_zone_5.csv",
+      "sha256": "c632e23027bee549e55b84d326cd27577ab92b0cf6265f3dfb5549f225e2c37c",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/merged/dataset_zone_4.csv",
+      "source_bytes": 4868178,
+      "source_rows": 33259,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "outside_temperature",
+        "inside_temperature",
+        "outside_humidity",
+        "inside_humidity",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "liters_total"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "outside_temperature": 31174,
+        "inside_temperature": 24316,
+        "outside_humidity": 31167,
+        "inside_humidity": 24317,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 17114,
+        "ph": 5354,
+        "soil_moisture": 22337,
+        "irrigation_duration_minutes": 0,
+        "liters_total": 0
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-02-09 00:00:00",
+          "2025-09-27 23:00:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "delivered_rows": 33259,
+      "delivered_bytes": 4868178,
+      "delivered_path": "irrigation_demand/arnesano/dataset_zone_4.csv",
+      "sha256": "503952454fec2358eb99470ea74e3d7971ddb5d047b6257dbb16f96ad3d41cae",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/preprocessed/dataset_zone_4_preprocessed.csv",
+      "source_bytes": 2333917,
+      "source_rows": 12676,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "month",
+        "day",
+        "hour",
+        "day_period",
+        "quarter",
+        "target_point_24h",
+        "target_mean_24h",
+        "water_vol_to_24h",
+        "water_vol_past_4h",
+        "real_moisture_delta"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 0,
+        "ph": 0,
+        "soil_moisture": 0,
+        "irrigation_duration_minutes": 0,
+        "month": 0,
+        "day": 0,
+        "hour": 0,
+        "day_period": 0,
+        "quarter": 0,
+        "target_point_24h": 0,
+        "target_mean_24h": 0,
+        "water_vol_to_24h": 0,
+        "water_vol_past_4h": 0,
+        "real_moisture_delta": 144
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-03-01 07:10:00",
+          "2025-09-23 14:40:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "delivered_rows": 12676,
+      "delivered_bytes": 2333917,
+      "delivered_path": "irrigation_demand/arnesano/preprocessed/dataset_zone_4_preprocessed.csv",
+      "sha256": "166d58fbf442a0656621923c5c47c8495a4a19ad362be9daa0b83ccbfaa3ebfe",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/preprocessed/dataset_zone_1_preprocessed.csv",
+      "source_bytes": 1760164,
+      "source_rows": 9531,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "month",
+        "day",
+        "hour",
+        "day_period",
+        "quarter",
+        "target_point_24h",
+        "target_mean_24h",
+        "water_vol_to_24h",
+        "water_vol_past_4h",
+        "real_moisture_delta"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 0,
+        "ph": 0,
+        "soil_moisture": 0,
+        "irrigation_duration_minutes": 0,
+        "month": 0,
+        "day": 0,
+        "hour": 0,
+        "day_period": 0,
+        "quarter": 0,
+        "target_point_24h": 0,
+        "target_mean_24h": 0,
+        "water_vol_to_24h": 0,
+        "water_vol_past_4h": 0,
+        "real_moisture_delta": 144
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-02-28 15:00:00",
+          "2025-09-04 18:50:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "delivered_rows": 9531,
+      "delivered_bytes": 1760164,
+      "delivered_path": "irrigation_demand/arnesano/preprocessed/dataset_zone_1_preprocessed.csv",
+      "sha256": "e3c8ce709e89d1a7944bfbcfc0120a2f0166b4198cdf390efad659fd3acb9a89",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/preprocessed/dataset_zone_5_preprocessed.csv",
+      "source_bytes": 2159346,
+      "source_rows": 11814,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "month",
+        "day",
+        "hour",
+        "day_period",
+        "quarter",
+        "target_point_24h",
+        "target_mean_24h",
+        "water_vol_to_24h",
+        "water_vol_past_4h",
+        "real_moisture_delta"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 0,
+        "ph": 0,
+        "soil_moisture": 0,
+        "irrigation_duration_minutes": 0,
+        "month": 0,
+        "day": 0,
+        "hour": 0,
+        "day_period": 0,
+        "quarter": 0,
+        "target_point_24h": 0,
+        "target_mean_24h": 0,
+        "water_vol_to_24h": 0,
+        "water_vol_past_4h": 0,
+        "real_moisture_delta": 144
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-02-11 09:20:00",
+          "2025-09-22 20:00:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "delivered_rows": 11814,
+      "delivered_bytes": 2159346,
+      "delivered_path": "irrigation_demand/arnesano/preprocessed/dataset_zone_5_preprocessed.csv",
+      "sha256": "305260f0d48a121a1f145fba772a2546df950af0aa8c74c87f526ecc3dc91f4e",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/preprocessed/dataset_zone_3_preprocessed.csv",
+      "source_bytes": 223079,
+      "source_rows": 1118,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "month",
+        "day",
+        "hour",
+        "day_period",
+        "quarter",
+        "target_point_24h",
+        "target_mean_24h",
+        "water_vol_to_24h",
+        "water_vol_past_4h",
+        "real_moisture_delta"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 0,
+        "ph": 0,
+        "soil_moisture": 0,
+        "irrigation_duration_minutes": 0,
+        "month": 0,
+        "day": 0,
+        "hour": 0,
+        "day_period": 0,
+        "quarter": 0,
+        "target_point_24h": 0,
+        "target_mean_24h": 0,
+        "water_vol_to_24h": 0,
+        "water_vol_past_4h": 0,
+        "real_moisture_delta": 144
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-02-14 13:10:00",
+          "2025-06-25 08:10:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "status": "small-file exception; original archive only"
+    },
+    {
+      "archive_member": "Soil Moisture, Irrigation Actuator and Weather Dat/02_processed_data/preprocessed/dataset_zone_2_preprocessed.csv",
+      "source_bytes": 2164170,
+      "source_rows": 11929,
+      "blank_records": 0,
+      "malformed_records": 0,
+      "fields": [
+        "ts",
+        "weather_temp",
+        "weather_humidity",
+        "weather_rain",
+        "weather_pressure",
+        "weather_wind_speed",
+        "weather_radiation",
+        "soil_temperature_0-7cm",
+        "soil_temperature_7-18cm",
+        "ec",
+        "ph",
+        "soil_moisture",
+        "irrigation_duration_minutes",
+        "month",
+        "day",
+        "hour",
+        "day_period",
+        "quarter",
+        "target_point_24h",
+        "target_mean_24h",
+        "water_vol_to_24h",
+        "water_vol_past_4h",
+        "real_moisture_delta"
+      ],
+      "missing_empty_cells": {
+        "ts": 0,
+        "weather_temp": 0,
+        "weather_humidity": 0,
+        "weather_rain": 0,
+        "weather_pressure": 0,
+        "weather_wind_speed": 0,
+        "weather_radiation": 0,
+        "soil_temperature_0-7cm": 0,
+        "soil_temperature_7-18cm": 0,
+        "ec": 0,
+        "ph": 0,
+        "soil_moisture": 0,
+        "irrigation_duration_minutes": 0,
+        "month": 0,
+        "day": 0,
+        "hour": 0,
+        "day_period": 0,
+        "quarter": 0,
+        "target_point_24h": 0,
+        "target_mean_24h": 0,
+        "water_vol_to_24h": 0,
+        "water_vol_past_4h": 0,
+        "real_moisture_delta": 144
+      },
+      "date_bounds_local": {
+        "ts": [
+          "2025-02-28 14:20:00",
+          "2025-09-23 10:10:00"
+        ]
+      },
+      "is_raw_values": {},
+      "device_counts": {},
+      "delivered_rows": 11929,
+      "delivered_bytes": 2164170,
+      "delivered_path": "irrigation_demand/arnesano/preprocessed/dataset_zone_2_preprocessed.csv",
+      "sha256": "7436f9d1b03da0dd4a76cf2005e9ded38881d88d6b85c7f20cf7a3dc561ee5ac",
+      "status": "extracted unchanged, verified row count and bytes",
+      "exact_duplicate_rows_removed": 0
+    }
+  ],
+  "network": {
+    "path": "network_models\\Balerma.inp",
+    "bytes": 137640,
+    "sha256": "3b82e6ec7185c2d3bc6fe678b8add166a1a1d6f9a92d31bfacdddbc18c55b09f",
+    "sections": {
+      "TITLE": 1,
+      "JUNCTIONS": 443,
+      "RESERVOIRS": 4,
+      "PIPES": 454,
+      "DEMANDS": 443,
+      "REACTIONS": 5,
+      "ENERGY": 2,
+      "TIMES": 10,
+      "OPTIONS": 16,
+      "REPORT": 20,
+      "COORDINATES": 447,
+      "BACKDROP": 4
+    },
+    "assets": {
+      "junctions": 443,
+      "reservoirs": 4,
+      "pipes": 454,
+      "pumps": 0,
+      "valves": 0,
+      "tanks": 0
+    },
+    "missing_pipe_endpoints": [],
+    "missing_coordinates": [],
+    "unmatched_demand_nodes": [],
+    "junction_elevation_m": [
+      1.2,
+      104.0
+    ],
+    "reservoir_head_m": [
+      112.0,
+      127.0
+    ],
+    "length_m": [
+      23.0,
+      2500.0
+    ],
+    "total_pipe_length_m": 100262.6,
+    "diameter_mm": [
+      113.0,
+      452.2
+    ],
+    "darcy_weisbach_roughness_mm": [
+      0.0025,
+      0.0025
+    ],
+    "base_demand_Lps": [
+      0.0,
+      5.55
+    ],
+    "total_base_demand_Lps": 2453.1000000000013,
+    "times": [
+      [
+        "DURATION",
+        "0:00:00"
+      ],
+      [
+        "HYDRAULIC",
+        "TIMESTEP",
+        "1:00:00"
+      ],
+      [
+        "QUALITY",
+        "TIMESTEP",
+        "0:06:00"
+      ],
+      [
+        "REPORT",
+        "TIMESTEP",
+        "1:00:00"
+      ],
+      [
+        "REPORT",
+        "START",
+        "0:00:00"
+      ],
+      [
+        "PATTERN",
+        "TIMESTEP",
+        "1:00:00"
+      ],
+      [
+        "PATTERN",
+        "START",
+        "0:00:00"
+      ],
+      [
+        "RULE",
+        "TIMESTEP",
+        "0:06:00"
+      ],
+      [
+        "START",
+        "CLOCKTIME",
+        "0:00:00"
+      ],
+      [
+        "STATISTIC",
+        "NONE"
+      ]
+    ],
+    "options": [
+      [
+        "UNITS",
+        "LPS"
+      ],
+      [
+        "PRESSURE",
+        "METERS"
+      ],
+      [
+        "HEADLOSS",
+        "D-W"
+      ],
+      [
+        "UNBALANCED",
+        "CONTINUE",
+        "10"
+      ],
+      [
+        "QUALITY",
+        "NONE"
+      ],
+      [
+        "DEMAND",
+        "MULTIPLIER",
+        "0.4500"
+      ],
+      [
+        "EMITTER",
+        "EXPONENT",
+        "0.5000"
+      ],
+      [
+        "VISCOSITY",
+        "1.000000"
+      ],
+      [
+        "DIFFUSIVITY",
+        "1.000000"
+      ],
+      [
+        "SPECIFIC",
+        "GRAVITY",
+        "1.000000"
+      ],
+      [
+        "TRIALS",
+        "40"
+      ],
+      [
+        "ACCURACY",
+        "0.00100000"
+      ],
+      [
+        "TOLERANCE",
+        "0.01000000"
+      ],
+      [
+        "CHECKFREQ",
+        "2"
+      ],
+      [
+        "MAXCHECK",
+        "10"
+      ],
+      [
+        "DAMPLIMIT",
+        "0.00000000"
+      ]
+    ]
+  },
+  "doukkala_raster": {
+    "path": "irrigation_demand/doukkala/festfao_irr_2017.tif",
+    "bytes": 28018094,
+    "md5": "b05541cc539ee0381a2f2a7482361ff9",
+    "sha256": "b06df12887f797ab2495be0ddb0fdc4ad714de2b0033ebf22c8f4b2c562adb34",
+    "publisher_md5_match": true,
+    "width": 2744,
+    "height": 1838,
+    "bands": 1,
+    "pixel_count": 5043472,
+    "dtype": "float64",
+    "tile_size": [
+      288,
+      192
+    ],
+    "compression": "PackBits",
+    "pixel_scale_m": [
+      30.0,
+      30.0
+    ],
+    "tiepoint": [
+      0.0,
+      0.0,
+      0.0,
+      504405.0,
+      3646215.0,
+      0.0
+    ],
+    "geokeys": [
+      1,
+      1,
+      0,
+      3,
+      1024,
+      0,
+      1,
+      1,
+      1025,
+      0,
+      1,
+      1,
+      3072,
+      0,
+      1,
+      32629
+    ],
+    "crs": "EPSG:32629",
+    "no_data_tag": null,
+    "value_counts": {
+      "finite": 5043472,
+      "nan": 0,
+      "infinite": 0,
+      "zero": 1122845
+    },
+    "finite_min": -9999.0,
+    "finite_max": 2667.8519999999935,
+    "units_and_temporal_aggregation": "Not specified in GeoTIFF tags; source describes daily model, file is a single-band annual-named raster. Do not treat as daily observations."
+  }
+}

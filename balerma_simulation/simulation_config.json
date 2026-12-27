@@ -1,0 +1,18 @@
+{
+  "dataset_name": "Balerma simulated irrigation telemetry v1",
+  "network_id": "BALERMA_BENCHMARK",
+  "original_sha256": "3b82e6ec7185c2d3bc6fe678b8add166a1a1d6f9a92d31bfacdddbc18c55b09f",
+  "simulation_start_utc": "2025-07-01T00:00:00+00:00",
+  "simulation_start_is_historical": false,
+  "duration_days": 7,
+  "step_seconds": 900,
+  "demand_multiplier_original": 0.45,
+  "demand_pattern": {"grouping": "nearest reservoir by sum of original pipe lengths; hypothetical, not actual hydraulic sectors", "night_multiplier": 0.38, "morning_amp": 0.58, "evening_amp": 0.38, "midday_amp": 0.11, "morning_center_hour": 6.0, "evening_center_hour": 19.0, "morning_width_hours": 2.2, "evening_width_hours": 2.4, "midday_width_hours": 3.0, "group_shift_hours": [0,1.5,-1.0,2.5], "day_factors": [1.0,0.95,1.03,0.98,1.02,0.92,1.0], "max_multiplier": 1.03},
+  "sensors": {"pressure_per_reservoir_group": 6, "flow_target": 16},
+  "leaks": {"location_count": 4, "orifice_diameters_mm": [10,25,50], "duration_hours": [4,9,18], "discharge_coefficient": 0.75, "gravity_m_s2": 9.80665, "start_hours": [[22.5,57.0,92.25],[31.0,73.75,120.5],[46.25,82.5,108.0],[18.75,67.25,137.0]], "representation": "EPANET junction emitter; no pipe mid-span or exact physical failure"},
+  "variant_solver": {"trials": 100, "relative_accuracy": 0.00001, "unbalanced": "STOP", "demand_model": "DDA (original EPANET default)"},
+  "verification": {"junction_continuity_tolerance_Lps": 0.01, "total_balance_tolerance_Lps": 0.02, "emitter_formula_tolerance_Lps": 0.02, "outside_event_match_tolerance_m_or_Lps": 0.01, "minimum_pressure_head_m": 0, "screen_low_pressure_head_m": 10, "screen_high_velocity_m_s": 3},
+  "noise": {"enabled": false, "description": "No noise, no randomly generated measurements; exact native EPANET model outputs rounded to 8 decimals in CSV. All hydraulic patterns and choices deterministic."},
+  "epanet": {"version_code": 20200, "bundled_windows_x64_library": "solver/epanet22.dll", "dll_sha256": "87fd7456a0b3ada99938e3e581b487248d9312f87a0e00eef56575169159e01d", "wheel_sha256": "f934e53a9a75e88a17520674d2f0ac297a4bca2c1803d726e917209dcbf9350d", "source": "https://pypi.org/project/wntr/1.3.2/#files", "wheel": "wntr-1.3.2-cp311-cp311-win_amd64.whl", "entry": "wntr/epanet/libepanet/windows-x64/epanet22.dll"}
+}
+
